@@ -6,7 +6,7 @@
  * lives here.
  */
 
-import type { InboundMessage, PlatformAdapter } from 'astra-dsh-messaging-core'
+import type { InboundMessage, PlatformAdapter } from '@astra-lab-group/astra-dsh-messaging-core'
 
 export interface QQOptions {
   /** App id from the QQ bot console. */

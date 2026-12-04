@@ -5,7 +5,7 @@ import {
   hostPort,
   runConnectLoop,
   type HostLike,
-} from 'astra-dsh-messaging-core'
+} from '@astra-lab-group/astra-dsh-messaging-core'
 import { QQAdapter } from './qq.js'
 
 export interface ContextLike {
